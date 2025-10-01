@@ -12,6 +12,6 @@
   "dependencies": {
     "express": "^4.16.0",
     "lodash": "^4.17.15",
-    "serialize-javascript": "^1.9.1"
+    "serialize-javascript": "^6.0.2"
   }
 }
